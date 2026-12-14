@@ -57,6 +57,6 @@ A smart Chrome extension for sharing conversation context across AI platforms by
 
 <img width="1917" height="786" alt="image" src="https://github.com/user-attachments/assets/63646687-bd22-4722-95f7-37e0f130c777" />
 
-<img width="418" height="468" alt="Screenshot 2026-06-27 172105" src="https://github.com/user-attachments/assets/9fdd6b40-b00f-4f62-b62a-60b2d161dfd3" />
+<img width="426" height="542" alt="image" src="https://github.com/user-attachments/assets/1643263f-6ab5-4204-800f-4c037f6bba95" />
 
 <img width="422" height="751" alt="image" src="https://github.com/user-attachments/assets/c0560614-a1f5-4026-b0db-4bd45033fefb" />
